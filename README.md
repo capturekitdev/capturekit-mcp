@@ -15,10 +15,6 @@ It lets Claude, Cursor, VS Code, Windsurf and any MCP client call the API as too
 
 CaptureKit runs this server for you at **`https://mcp.capturekit.dev/`** (Streamable HTTP). Send your API key in the `x-api-key` header; nothing to install.
 
-```sh
-claude mcp add --transport http capturekit https://mcp.capturekit.dev/ --header "x-api-key: YOUR_API_KEY"
-```
-
 ```json
 {
   "mcpServers": {
@@ -35,12 +31,6 @@ claude mcp add --transport http capturekit https://mcp.capturekit.dev/ --header 
 The hosted server and this package expose the same API; run the package locally when you want stdio, your own network egress, or to self-host it.
 
 ## Run it locally
-
-### Claude Code
-
-```sh
-claude mcp add capturekit --env CAPTUREKIT_API_KEY=YOUR_API_KEY -- npx -y @capturekitdev/mcp
-```
 
 ### Claude Desktop, Cursor, Windsurf and other clients
 
