@@ -6,7 +6,7 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "capturekit-mcp": "./dist/stdio.js"
+    "capturekit-mcp": "dist/stdio.js"
   },
   "exports": {
     ".": {

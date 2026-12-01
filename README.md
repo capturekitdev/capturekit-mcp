@@ -1,5 +1,7 @@
 # CaptureKit MCP Server
 
+[![capturekitdev/capturekit-mcp MCP server](https://glama.ai/mcp/servers/capturekitdev/capturekit-mcp/badges/score.svg)](https://glama.ai/mcp/servers/capturekitdev/capturekit-mcp)
+
 Official [Model Context Protocol](https://modelcontextprotocol.io) server for the [CaptureKit](https://www.capturekit.dev) screenshot API.
 
 Capture websites as PNG, JPEG, WebP or PDF, extract their content, or analyse them with AI.
